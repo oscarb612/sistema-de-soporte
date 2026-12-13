@@ -69,11 +69,26 @@
         .filters { display:flex; gap:10px; align-items:end; flex-wrap:wrap; margin-bottom:16px; }
         .filters label { min-width:220px; }
         .details { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+        .support-pagination { display:flex; flex-direction:column; align-items:center; gap:12px; width:100%; padding-top:30px; }
+        .support-pagination-summary { margin:0; color:var(--muted); font-size:14px; text-align:center; }
+        .support-pagination-links { display:flex; align-items:center; justify-content:center; gap:6px; flex-wrap:wrap; }
+        .support-pagination-link,
+        .support-pagination-page,
+        .support-pagination-dots { display:inline-flex; align-items:center; justify-content:center; min-width:40px; min-height:40px; padding:0 12px; border:1px solid var(--line); border-radius:10px; background:#fff; color:var(--ink); font-size:14px; font-weight:700; line-height:1; }
+        .support-pagination-link { gap:6px; }
+        .support-pagination-link:hover,
+        .support-pagination-page:hover { border-color:var(--brand); color:var(--brand); box-shadow:0 4px 12px rgba(17, 100, 102, .12); transform:translateY(-1px); }
+        .support-pagination-page.active { border-color:var(--brand); background:var(--brand); color:#fff; box-shadow:0 4px 12px rgba(17, 100, 102, .22); }
+        .support-pagination-link.disabled { background:#eef3f7; color:#9aa7b6; cursor:not-allowed; }
+        .support-pagination-dots { min-width:28px; padding:0 4px; border-color:transparent; background:transparent; color:var(--muted); }
+        .support-pagination-chevron { font-size:18px; font-weight:400; line-height:1; }
         @media (max-width: 760px) {
             .topbar, .page-head { align-items:stretch; flex-direction:column; }
             .stats, .form-grid, .details { grid-template-columns:1fr; }
             .full { grid-column:auto; }
             table { display:block; overflow-x:auto; }
+            .support-pagination-link { min-width:40px; padding:0 10px; }
+            .support-pagination-label { display:none; }
         }
     </style>
 </head>
