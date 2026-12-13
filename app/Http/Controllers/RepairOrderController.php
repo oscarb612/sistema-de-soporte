@@ -36,7 +36,7 @@ class RepairOrderController extends Controller
                 });
             })
             ->latest()
-            ->paginate(50)
+            ->paginate(20)
             ->withQueryString();
 
         return view('repair-orders.index', [
